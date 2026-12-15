@@ -1,0 +1,6 @@
+{
+  "name": "XPRESS AI STUDIO",
+  "description": "Production AI video editing, multi-character movie dubbing, voice synthesis, automatic video parts, and script generation studio.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
